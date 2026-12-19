@@ -205,7 +205,7 @@ class WatchDial(
     private inner class DialView(
         c: Context, val hx: Float, val hy: Float, val R: Float, val right: Boolean, val items: List<DeckTool>
     ) : View(c) {
-        var bloom = 0f
+        private var bloomValue = 0f
         private var sel = -1
         private var downInCentre = false
         private var downX = 0f
@@ -221,7 +221,9 @@ class WatchDial(
         private val oval2 = RectF()
         private val ram = freeRamLabel()
 
-        fun setBloom(v: Float) { bloom = v; invalidate() }
+        fun setBloom(v: Float) { bloomValue = v; invalidate() }
+
+        val bloom: Float get() = bloomValue
 
         fun tick() {
             val lv = ArcStyle.hapticLevel
@@ -254,7 +256,7 @@ class WatchDial(
 
         override fun onDraw(canvas: Canvas) {
             try {
-                val p = bloom
+                val p = bloomValue
                 val accent = ArcStyle.accentColor()
                 val fadeP = p.coerceIn(0f, 1f)
                 canvas.drawColor(((0x66 * fadeP).toInt() shl 24))
