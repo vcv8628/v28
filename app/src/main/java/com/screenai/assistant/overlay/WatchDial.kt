@@ -120,14 +120,14 @@ class WatchDial(
             )
             wm.addView(fl, lp)
             root = fl; dial = v; closing = false
-            v.setBloom(0f)
+            v.updateBloom(0f)
             if (ArcStyle.anim == 2) {
-                v.setBloom(1f)
+                v.updateBloom(1f)
             } else {
                 val a = ValueAnimator.ofFloat(0f, 1f)
                 a.duration = 340L
                 a.interpolator = OvershootInterpolator(1.5f)
-                a.addUpdateListener { v.setBloom(it.animatedValue as Float) }
+                a.addUpdateListener { v.updateBloom(it.animatedValue as Float) }
                 anim = a
                 a.start()
             }
@@ -166,7 +166,7 @@ class WatchDial(
         val a = ValueAnimator.ofFloat(v.bloom, 0f)
         a.duration = 170L
         a.interpolator = DecelerateInterpolator()
-        a.addUpdateListener { v.setBloom(it.animatedValue as Float) }
+        a.addUpdateListener { v.updateBloom(it.animatedValue as Float) }
         a.addListener(object : AnimatorListenerAdapter() {
             private var done = false
             override fun onAnimationEnd(animation: Animator) { if (!done) { done = true; finish() } }
@@ -221,7 +221,7 @@ class WatchDial(
         private val oval2 = RectF()
         private val ram = freeRamLabel()
 
-        fun setBloom(v: Float) { bloom = v; invalidate() }
+        fun updateBloom(v: Float) { bloom = v; invalidate() }
 
         fun tick() {
             val lv = ArcStyle.hapticLevel
