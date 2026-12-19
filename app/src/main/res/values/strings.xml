@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ProtoAI</string>
+    <string name="widget_description">Start or stop the floating assistant with one tap.</string>
+    <string name="control_description">Lets ProtoAI tap, type and scroll in other apps, only when you start a task in the Agent screen. A bar shows every step and has a Stop button.</string>
+    <string name="shortcut_voice_short">Agent voice</string>
+    <string name="shortcut_voice_long">Start voice agent</string>
+    <string name="shortcut_brain_short">Personal Brain</string>
+    <string name="shortcut_brain_long">Open Personal Brain</string>
+    <string name="shortcut_assist_short">Screen Assist</string>
+    <string name="shortcut_assist_long">Open Screen Assist</string>
+</resources>

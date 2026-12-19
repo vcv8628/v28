@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.ScreenAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0D12</item>
+        <item name="android:colorBackground">#0B0D12</item>
+        <item name="android:statusBarColor">#0B0D12</item>
+        <item name="android:navigationBarColor">#0B0D12</item>
+        <item name="android:textColorPrimary">#F1F5F9</item>
+    </style>
+</resources>

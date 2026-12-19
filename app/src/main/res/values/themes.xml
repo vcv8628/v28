@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.ScreenAI" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F5F7FA</item>
+        <item name="android:colorBackground">#F5F7FA</item>
+        <item name="android:statusBarColor">#F5F7FA</item>
+        <item name="android:navigationBarColor">#F5F7FA</item>
+        <item name="android:textColorPrimary">#0F172A</item>
+    </style>
+    <style name="Theme.ScreenAI.Transparent" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

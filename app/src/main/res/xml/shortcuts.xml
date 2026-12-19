@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="agent_voice"
+        android:enabled="true"
+        android:icon="@drawable/ic_stat"
+        android:shortcutShortLabel="@string/shortcut_voice_short"
+        android:shortcutLongLabel="@string/shortcut_voice_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.screenai.assistant"
+            android:targetClass="com.screenai.assistant.MainActivity">
+            <extra android:name="shortcut_target" android:value="agent_voice" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="personal_brain"
+        android:enabled="true"
+        android:icon="@drawable/ic_stat"
+        android:shortcutShortLabel="@string/shortcut_brain_short"
+        android:shortcutLongLabel="@string/shortcut_brain_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.screenai.assistant"
+            android:targetClass="com.screenai.assistant.MainActivity">
+            <extra android:name="shortcut_target" android:value="knowledge" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="screen_assist"
+        android:enabled="true"
+        android:icon="@drawable/ic_stat"
+        android:shortcutShortLabel="@string/shortcut_assist_short"
+        android:shortcutLongLabel="@string/shortcut_assist_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.screenai.assistant"
+            android:targetClass="com.screenai.assistant.MainActivity">
+            <extra android:name="shortcut_target" android:value="assist" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>
